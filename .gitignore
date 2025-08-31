@@ -1,0 +1,17 @@
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Editor dirs
+.idea/
+
+# Logs and temp
+*.log
+*.tmp
+
+# Keep PDFs tracked (do not ignore)
+# Add other large files to LFS if they exceed 100MB

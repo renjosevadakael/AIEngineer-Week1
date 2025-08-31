@@ -1,0 +1,2 @@
+# Treat PDFs normally; if PDFs grow large (>100MB) consider Git LFS
+*.pdf binary
